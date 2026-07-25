@@ -1,3 +1,15 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   ft_recursive_factorial.c                           :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: juho <juho@student.42kl.edu.my>            +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/07/22 16:31:40 by juho              #+#    #+#             */
+/*   Updated: 2026/07/22 16:31:40 by juho             ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
 int	ft_recursive_factorial(int nb)
 {
 	if (nb < 0)
@@ -9,7 +21,8 @@ int	ft_recursive_factorial(int nb)
 /*
 int	ft_recursive_factorial(int nb)
 {
-	int	i;
+	int		i;
+
 	if (nb < 0)
 	{
 		return (0);
