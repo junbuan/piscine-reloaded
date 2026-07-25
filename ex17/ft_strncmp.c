@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   ft_strncmp.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: juho <juho@student.42kl.edu.my>            +#+  +:+       +#+        */
+/*   By: juho <juho@student.42.fr>                  +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/07/24 19:03:14 by juho              #+#    #+#             */
-/*   Updated: 2026/07/24 19:03:14 by juho             ###   ########.fr       */
+/*   Updated: 2026/07/25 18:25:29 by juho             ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,12 +14,12 @@
 
 int	ft_strncmp(char *s1, char *s2)
 {
-	int		i;
+	int	i;
 
 	if (n == 0)
 		return (0);
 	i = 0;
 	while (s1[i] && s1[i] == s2[i])
 		i++;
-	return (unsigned char)s1[i] - (unsigned char)s2[i]);
+	return ((unsigned char)s1[i] - (unsigned char)s2[i]);
 }
