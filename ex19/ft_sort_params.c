@@ -6,11 +6,16 @@
 /*   By: juho <juho@student.42kl.edu.my>            +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/07/25 18:26:34 by juho              #+#    #+#             */
-/*   Updated: 2026/07/25 22:58:46 by juho             ###   ########.fr       */
+/*   Updated: 2026/07/25 23:20:10 by juho             ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include <unistd.h>
+
+void	ft_putchar(char c)
+{
+	write(1, &c, 1);
+}
 
 int	ft_strcmp(char *s1, char *s2)
 {
@@ -34,22 +39,22 @@ void	ft_putstr(char *str)
 void	ft_sort_params(int argc, char **argv)
 {
 	int	i;
-	int	sub;
+	int	j;
 	char	*tmp;
 
 	i = 1;
 	while (i < argc - 1)
 	{
-		sub = i + 1;
-		while (sub < argc)
+		j = i + 1;
+		while (j < argc)
 		{
-			if (ft_strcmp(argv[i], argv[sub]) > 0)
+			if (ft_strcmp(argv[i], argv[j]) > 0)
 			{
 				tmp = argv[i];
-				argv[i] = argv[sub];
-				argv[sub] = tmp;
+				argv[i] = argv[j];
+				argv[j] = tmp;
 			}
-			sub++;
+			j++;
 		}
 		i++;
 	}
