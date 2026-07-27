@@ -5,23 +5,69 @@
 /*                                                    +:+ +:+         +:+     */
 /*   By: juho <juho@student.42.fr>                  +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/07/25 18:26:34 by juho              #+#    #+#             */
-/*   Updated: 2026/07/25 19:00:07 by juho             ###   ########.fr       */
+/*   Created: 2026/07/26 20:20:08 by juho              #+#    #+#             */
+/*   Updated: 2026/07/26 22:31:37 by juho             ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
- #include <unistd.h>
+#include <unistd.h>
 
 void	ft_putchar(char c);
 
-void ft_sort_params(int argc, char **argv)
+void	ft_putstr(char *str)
 {
-    
+	int	i;
+
+	i = 0;
+	while (str[i] != '\0')
+	{
+		ft_putchar(str[i]);
+		i++;
+	}
+}
+
+void	ft_swap(char **a, char **b)
+{
+	char	*temp;
+
+	temp = *a;
+	*a = *b;
+	*b = temp;
+}
+
+int	ft_strcmp(char *s1, char *s2)
+{
+	int	i;
+
+	i = 0;
+	while (s1[i] == s2[i] && s1[i] != '\0')
+		i++;
+	return (s1[i] - s2[i]);
 }
 
 int	main(int argc, char **argv)
 {
-    
-}
+	int	i;
+	int	j;
 
- 
+	i = 1;
+	while (i < argc -1)
+	{
+		j = 1;
+		while (j < argc -1)
+		{
+			if (ft_strcmp(argv[j], argv[j + 1]) > 0)
+				ft_swap(&argv[j], &argv[j + 1]);
+			j++;
+		}
+		i++;
+	}
+	i = 1;
+	while (i < argc)
+	{
+		ft_putstr(argv[i]);
+		ft_putchar('\n');
+		i++;
+	}
+	return (0);
+}

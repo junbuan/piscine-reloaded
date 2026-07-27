@@ -6,16 +6,13 @@
 /*   By: juho <juho@student.42.fr>                  +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/07/24 21:14:22 by juho              #+#    #+#             */
-/*   Updated: 2026/07/25 18:26:49 by juho             ###   ########.fr       */
+/*   Updated: 2026/07/26 20:13:35 by juho             ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include <unistd.h>
 
-void	ft_putchar(char c)
-{
-	write(1, &c, 1);
-}
+void	ft_putchar(char c);
 
 int	main(int argc, char **argv)
 {
